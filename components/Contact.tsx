@@ -24,7 +24,7 @@ const WEB3FORMS_ACCESS_KEY = "c19baa94-218b-496c-aa27-e85f425fbb5b";
 type Status = "idle" | "sending" | "success" | "error";
 
 const infoCards = [
-  { icon: Mail, label: "Email us", value: "yogeshsen@gmail.com" },
+  { icon: Mail, label: "Email us", value: "yogeshsen707@gmail.com" },
   { icon: Phone, label: "Call us", value: "+91 8827884271" },
   { icon: MapPin, label: "Studio", value: "Jhansi, Uttar Pradesh, India" },
 ];
